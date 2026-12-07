@@ -13,7 +13,7 @@
 Ссылка на файл Figma команды (тот же файл, что в задании 1):
 
 ```
-https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?t=Um4E1xEgfEdRyvnx-1
+https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=19-2&t=QfRitsiLUJD33pYR-1
 ```
 
 ## Условие
